@@ -1,4 +1,4 @@
-import { StyleSheet, Switch, View, Text } from 'react-native';
+import { StyleSheet, Switch, View } from 'react-native';
 
 import { AppText } from '@/components/atoms/AppText';
 import { Button } from '@/components/atoms/Button';
@@ -55,14 +55,14 @@ export default function ProfileScreen() {
 
         <View style={styles.stats}>
           {stat(favoriteCount, 'Favoris')}
-          {stat(createdCount, 'Recettes crées')}
+          {stat(createdCount, 'Recettes créées')}
         </View>
         <View style={styles.stats}>
           {stat(cookedCount, 'Plats réalisés')}
           {stat(average === null ? '—' : average.toFixed(1), 'Note moyenne')}
         </View>
-    
-        <View style={card}>{setting('Thème sombre', isDark, toggleTheme)} </View>
+
+        <View style={card}>{setting('Thème sombre', isDark, toggleTheme)}</View>
 
         <AppText variant="caption" muted>
           Développement
